@@ -9,8 +9,8 @@ SatPass Planner is an app for iPhone, iPad and Mac. It predicts when satellites 
 | Name | SatPass Planner (App Store: SatPass: Satellite Tracker) |
 | Developer | Glenn Gladchun |
 | Platforms | iPhone, iPad and Mac, with a native app on each |
-| Version | 1.0, released in November 2026 |
-| Price | Free. SatPass Pro costs $9.99 one time, or $2.99 per year. One purchase is good for all your devices, and Family Sharing is on. |
+| Version | 1.0, first release in November 2026 |
+| Price | Free. SatPass Pro costs $9.99 one time, or $2.99 per year. One purchase gives you Pro on all your devices, and Family Sharing is available. |
 | App Store | https://apps.apple.com/app/id6833675034 |
 | Press contact | tuaregoxffff@icloud.com |
 | Support | https://github.com/Tuareg0xFFFF/SatPass-PUB-/issues |

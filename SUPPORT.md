@@ -2,7 +2,7 @@
 
 SatPass Planner predicts satellite passes on iPhone, iPad and Mac. It also gives Doppler tuning and radio control for radio amateurs. On your device, its name is SatPass. This page tells you how to find help, report a problem or ask for a feature.
 
-Last updated: November 22, 2026
+Last updated: December 17, 2026
 
 ## Help
 
@@ -19,10 +19,17 @@ Open an issue on GitHub:
 2. **The alerts do not arrive.**
    - Make sure that notifications for SatPass are on in the system Settings.
    - Make sure that alerts are on for this device in Settings › Alerts. Each device has its own switch. Thus your iPhone, iPad and Mac do not all give an alert for the same pass.
-3. **Radio or rotator control does not connect.**
+3. **Radio or rotator control through the network does not connect.**
    - Make sure that rigctld or rotctld runs and that this device can connect to it. Try the address and the port from a different computer.
    - On iPhone and iPad, make sure that Local Network access for SatPass is on in the system Settings › Privacy & Security.
-4. Make sure that you have the latest version of SatPass from the App Store.
+   - On a Mac, make sure that Local Network access for SatPass is on in System Settings › Privacy & Security › Local Network.
+4. **USB radio control on a Mac does not work.**
+   - CAUTION: Set the radio menu items USB SEND and USB Keying to OFF. If they use DTR or RTS, the radio can transmit for a moment when SatPass opens the port.
+   - In Settings › Radio and Rotator, set Connection to USB cable. Then select the port. If the port is not in the list, select Refresh.
+   - Set the CI-V address and the baud rate to the values in the radio menu.
+   - Close other apps that use the port.
+   - Then select Test Connection.
+5. Make sure that you have the latest version of SatPass from the App Store.
 
 ## Report a problem
 
@@ -31,7 +38,7 @@ Include this data:
 - **The SatPass version:** Settings › Acknowledgements, at the bottom.
 - **The device and the system:** the device model, and the iOS, iPadOS or macOS version.
 - **The satellite and the pass,** for a problem with a prediction: the name or NORAD number of the satellite, and the date and time.
-- **For radio control:** the radio model, the rotator model and the Hamlib version (`rigctld --version`).
+- **For radio control:** the radio model, the rotator model and the connection (network or USB cable). For a network connection, also give the Hamlib version (`rigctld --version`). For a USB cable, also give the CI-V address and the baud rate.
 - **The steps that cause the problem,** the result that you expected and the result that you saw.
 - **Screenshots or a screen video,** if they help.
 
@@ -46,10 +53,10 @@ SatPass uses the standard SGP4 orbit model. The orbit data is usually less than 
 SatPass works offline. It predicts on your device from the last orbit data that it downloaded. It also shows the age of that data.
 
 **The radios that SatPass can control.**
-SatPass can control all radios and rotators that Hamlib supports. It connects to rigctld and rotctld on a computer on your network. Radio control is part of SatPass Pro.
+SatPass can control all radios and rotators that Hamlib supports. It connects to rigctld and rotctld on a computer on your network. On a Mac, SatPass can also control an Icom CI-V radio and a GS-232 rotator through a USB cable, with no other software. Radio control is part of SatPass Pro.
 
 **The price of Pro.**
-SatPass Pro costs US $14.99 each year, or $49.99 one time. Both options are for iPhone, iPad and Mac. Both options work with Family Sharing.
+SatPass Pro costs US $2.99 each year, or US $9.99 one time. The App Store shows the price in your currency. Both options are for iPhone, iPad and Mac. Both options work with Family Sharing.
 
 **The sources of the data.**
 The orbit data comes from CelesTrak, which uses data from USSPACECOM. The radio transmitter data comes from SatNOGS DB (CC BY-SA 4.0). Refer to Settings › Acknowledgements.

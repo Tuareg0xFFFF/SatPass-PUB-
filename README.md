@@ -1,6 +1,6 @@
 # SatPass Planner
 
-This repository is the public part of SatPass Planner. SatPass Planner is an app for iPhone, iPad and Mac that predicts satellite passes on your device. It has a timeline for many satellites, Doppler tuning, and radio and rotator control through Hamlib.
+This repository is the public part of SatPass Planner. SatPass Planner is an app for iPhone, iPad and Mac that predicts satellite passes on your device. It has a timeline for many satellites, Doppler tuning, and radio and rotator control through Hamlib or, on a Mac, through a USB cable.
 
 - [Support](SUPPORT.md): help, problem reports and feature requests
 - [Privacy Policy](PRIVACY.md): SatPass collects no data

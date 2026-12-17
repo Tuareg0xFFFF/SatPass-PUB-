@@ -1,6 +1,6 @@
 # Privacy Policy for SatPass Planner
 
-Last updated: December 16, 2026
+Last updated: December 17, 2026
 
 SatPass Planner predicts when satellites pass over you. It is for radio amateurs and satellite observers, on iPhone, iPad and Mac. On your device, its name is SatPass. This policy applies to the app on all three platforms.
 
@@ -16,13 +16,15 @@ SatPass Planner predicts when satellites pass over you. It is for radio amateurs
 
 **Apple Maps, when you add or edit a location.** SatPass sends the coordinates of that location to Apple to find its time zone. The [Apple privacy policy](https://www.apple.com/legal/privacy/) applies.
 
-**iCloud.** iCloud syncs your saved locations with their skylines, your favorite satellites, your alert rules and your contact log between your devices. This data is in your private iCloud database. The developer cannot read it.
+**Apple Maps, for the ground track.** The details of a pass show a map of the ground track. Apple supplies the map pictures for the area of the pass near your location. The [Apple privacy policy](https://www.apple.com/legal/privacy/) applies.
+
+**iCloud.** iCloud syncs your saved locations with their skylines and light pollution classes, your favorite satellites, your alert rules and your contact log between your devices. This data is in your private iCloud database. The developer cannot read it.
 
 **hams.at, for rover activations (Pro).** When you open the Activations screen or the details of a pass, SatPass downloads the public list of activations from `hams.at`. The request contains no location, no callsign and no account data. hams.at sees the IP address of your device and the time. SatPass calculates on your device which activations you can work.
 
 **Data sources that you add.** You can add an orbit data source from a web address. SatPass then downloads the data directly from that address.
 
-**Your radio and rotator.** For radio or rotator control, SatPass connects only to the rigctld or rotctld address that you type. This address is usually a computer on your network. On iPhone and iPad, the system first asks for Local Network permission.
+**Your radio and rotator.** For radio or rotator control, SatPass connects only to the rigctld or rotctld address that you type. This address is usually a computer on your network. The system first asks for Local Network permission. On a Mac, SatPass can also control a radio and a rotator through a USB cable. SatPass then sends commands only to the port that you select, and it sends no data to a network.
 
 **SatPass makes no other connections.**
 
@@ -31,7 +33,7 @@ SatPass Planner predicts when satellites pass over you. It is for radio amateurs
 - SatPass uses your location to calculate which satellites pass over you, and when.
 - You can type a Maidenhead grid square or coordinates. SatPass then does not need location access.
 - An approximate location is sufficient. SatPass works when Precise Location is off.
-- SatPass uses your location on your device. It sends the location only to Apple, for the time zone search above.
+- SatPass uses your location on your device. It sends the location only to Apple, for the time zone search and the map above.
 
 ## Camera and motion sensors
 
@@ -45,7 +47,7 @@ SatPass Planner predicts when satellites pass over you. It is for radio amateurs
 - The SSTV decoder makes pictures from the sound of your radio. It listens to the microphone or to the audio input of your device, or it reads an audio file that you select.
 - The system asks for microphone access the first time. Without microphone access, the decoder reads audio files only.
 - SatPass decodes the sound on your device. SatPass does not record, store or send the sound.
-- SatPass keeps each decoded picture on your device, with its mode, its time and the name of the satellite. The pictures do not go to iCloud.
+- SatPass keeps each decoded picture on your device, with its mode, its time and the name of the satellite. SatPass does not sync the pictures through iCloud. A backup of your device can include them.
 - Share sends a picture only to the app or the person that you select. Save Image puts a picture in your photo library. SatPass does not read your photo library.
 
 ## Notifications, alarms and Live Activities
@@ -67,7 +69,7 @@ The system on your device schedules the pass alerts and the pass alarms, and it 
 - **On your device, for the SSTV decoder:** the decoded pictures, with their mode, time and satellite.
 - **In the search index of your device:** the names of the satellites in the catalog, so that Spotlight and Siri can find them. This index contains no data about you.
 - **On your device, in the system:** the pass alarms and the Live Activities that you set.
-- **In your private iCloud database,** if iCloud is on: the saved locations with their skylines, the favorite satellites, the alert rules and the contact log. Each contact has the callsigns and grid squares of the two stations, the time, the satellite, the frequencies, the reports and your note.
+- **In your private iCloud database,** if iCloud is on: the saved locations, the favorite satellites, the alert rules and the contact log. A saved location can have a skyline and a light pollution class. Each contact has the callsigns and grid squares of the two stations, the time, the satellite, the frequencies, the reports and your note.
 
 ## Purchases
 

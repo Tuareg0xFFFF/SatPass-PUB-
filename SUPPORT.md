@@ -27,6 +27,7 @@ Open an issue on GitHub:
    - CAUTION: Set the radio menu items USB SEND and USB Keying to OFF. If they use DTR or RTS, the radio can transmit for a moment when SatPass opens the port.
    - In Settings › Radio and Rotator, set Connection to USB cable. Then select the port. If the port is not in the list, select Refresh.
    - Set the CI-V address and the baud rate to the values in the radio menu.
+   - If SatPass does not tune the receiver, set split to off on the radio.
    - Close other apps that use the port.
    - Then select Test Connection.
 5. Make sure that you have the latest version of SatPass from the App Store.
@@ -53,7 +54,7 @@ SatPass uses the standard SGP4 orbit model. The orbit data is usually less than 
 SatPass works offline. It predicts on your device from the last orbit data that it downloaded. It also shows the age of that data.
 
 **The radios that SatPass can control.**
-SatPass can control all radios and rotators that Hamlib supports. It connects to rigctld and rotctld on a computer on your network. On a Mac, SatPass can also control an Icom CI-V radio and a GS-232 rotator through a USB cable, with no other software. Radio control is part of SatPass Pro.
+SatPass can control all radios and rotators that Hamlib supports. It connects to rigctld and rotctld on a computer on your network. On a Mac, SatPass can also control an Icom CI-V radio and a GS-232 rotator through a USB cable, with no other software. Through the cable, SatPass sets the transmit frequency only on an IC-9700, an IC-9100 or an IC-910H in satellite mode. With the IC-705 and other Icom radios, it tunes the receiver while split is off. For two-way contacts with these radios, use rigctld. Radio control is part of SatPass Pro.
 
 **The price of Pro.**
 SatPass Pro costs US $2.99 each year, or US $9.99 one time. The App Store shows the price in your currency. Both options are for iPhone, iPad and Mac. Both options work with Family Sharing.

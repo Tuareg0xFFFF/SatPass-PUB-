@@ -75,6 +75,7 @@ The system on your device schedules the pass alerts and the pass alarms, and it 
 - **On your device, for the transits:** the search radius, and the selection of the Sun, the Moon or both.
 - **In the search index of your device:** the names of the satellites in the catalog, so that Spotlight and Siri can find them. This index contains no data about you.
 - **On your device, in the system:** the pass alarms and the Live Activities that you set.
+- **On your device, for the request to rate SatPass:** at most 10 dates, one number and one app version. The dates are your first start, some days of use, the last request and the last radio error. The number counts your saved contacts and tracked passes. SatPass sends this data to no one.
 - **In your private iCloud database,** if iCloud is on: the saved locations, the favorite satellites, the alert rules and the contact log. A saved location can have a skyline and a light pollution class. Each contact has the callsigns and grid squares of the two stations, the time, the satellite, the frequencies, the reports and your note.
 
 ## Purchases

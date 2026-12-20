@@ -9,7 +9,7 @@ SatPass Planner is an app for iPhone, iPad and Mac. It predicts when satellites 
 | Name | SatPass Planner (App Store: SatPass: Satellite Tracker) |
 | Developer | Glenn Gladchun |
 | Platforms | iPhone, iPad and Mac, with a native app on each |
-| Version | 1.0, first release in November 2026 |
+| Version | iPhone and iPad: 1.1 (December 2026). Mac: 1.0. The first release (1.0) was in November 2026. |
 | Price | Free. SatPass Pro costs $9.99 one time, or $2.99 per year. One purchase gives you Pro on all your devices, and Family Sharing is available. |
 | App Store | https://apps.apple.com/app/id6833675034 |
 | Press contact | tuaregoxffff@icloud.com |
@@ -24,8 +24,19 @@ SatPass Planner is an app for iPhone, iPad and Mac. It predicts when satellites 
 - Point & Track on iPhone and iPad: the camera view shows the path of the satellite in the sky.
 - For radio amateurs: the transmitters and frequencies of each satellite, and a Doppler table for each pass.
 - Maidenhead grid locators. Geostationary satellites such as QO-100 show as always above the horizon, or never above it, for your location.
-- Pass alerts and widgets. iCloud syncs your locations, favorites and alert rules at no cost.
+- Pass alerts and widgets. iCloud syncs your locations, favorites, alert rules and contact log at no cost.
 - No account and no ads. SatPass does not track you, and the developer collects no data.
+
+## New in version 1.1 (iPhone and iPad)
+
+- Skyline scan: scan the skyline of a location with the camera. SatPass then shows the clear part of each pass.
+- Pass alarms (Pro): an alarm for a pass plays also in silent mode and when a Focus is on.
+- Live Activities (Pro): the Lock Screen shows the countdown to a pass.
+- Sked planner (Pro): find the times when you and one other station see the same satellite.
+- Rover activations (Pro): see the planned activations from hams.at that you can work from your location.
+- SSTV decoder: decode the SSTV pictures of the ISS and other satellites, through the microphone or from an audio file.
+- Contact log: log each contact of a pass, and export the log as an ADIF file for Logbook of The World.
+- Stars, Moon and planets: at night, the sky charts show the bright stars, the constellations, the Moon and the planets.
 
 ## SatPass Pro
 

@@ -9,7 +9,7 @@ SatPass Planner is an app for iPhone, iPad and Mac. It predicts when satellites 
 | Name | SatPass Planner (App Store: SatPass: Satellite Tracker) |
 | Developer | Glenn Gladchun |
 | Platforms | iPhone, iPad and Mac, with a native app on each |
-| Version | iPhone and iPad: 1.1 (December 2026). Mac: 1.0. The first release (1.0) was in November 2026. |
+| Version | 1.1 (December 2026). The first release (1.0) was in November 2026. |
 | Price | Free. SatPass Pro costs $9.99 one time, or $2.99 per year. One purchase gives you Pro on all your devices, and Family Sharing is available. |
 | App Store | https://apps.apple.com/app/id6833675034 |
 | Press contact | tuaregoxffff@icloud.com |
@@ -41,7 +41,7 @@ SatPass Planner is an app for iPhone, iPad and Mac. It predicts when satellites 
 ## SatPass Pro
 
 - Live Doppler tuning.
-- Radio and rotator control with rigctld and rotctld from Hamlib, over your network.
+- Radio and rotator control with rigctld and rotctld from Hamlib, over your network. On a Mac, SatPass can also control a GS-232 rotator, and an IC-9700, IC-9100 or IC-910H in satellite mode, through a USB cable.
 - An antenna guide for handheld antennas: haptic pulses and a tone increase as the antenna points nearer to the satellite.
 - Predictions for 10 days, and the full timeline.
 - The next pass in the Mac menu bar, and all widgets.

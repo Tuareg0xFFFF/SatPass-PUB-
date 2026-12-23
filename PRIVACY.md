@@ -1,6 +1,6 @@
 # Privacy Policy for SatPass Planner
 
-Last updated: December 20, 2026
+Last updated: December 23, 2026
 
 SatPass Planner predicts when satellites pass over you. It is for radio amateurs and satellite observers, on iPhone, iPad and Mac. On your device, its name is SatPass. This policy applies to the app on all three platforms.
 
@@ -9,10 +9,11 @@ SatPass Planner predicts when satellites pass over you. It is for radio amateurs
 - SatPass collects no data for the developer. SatPass has no analytics, no ads and no account, and it does not track you.
 - SatPass calculates the pass predictions on your device. Your location does not go to the developer.
 - SatPass downloads public satellite data from the data server of the developer. These requests contain no personal data. The sections below give the details.
+- You can send a report to AMSAT about a satellite. The report is public. SatPass sends it only when you select Send.
 
 ## The connections that SatPass makes
 
-**The SatPass data server.** SatPass downloads orbit data and radio transmitter data from `satpass-data.pages.dev`. The orbit data comes from CelesTrak, which uses data from USSPACECOM. The transmitter data comes from SatNOGS DB. The developer operates this server on Cloudflare Pages. The requests ask only for public data files and contain no data about you. Cloudflare uses the IP address of your device to send the files, as all web hosts do. The [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/) applies. The developer does not receive or keep request logs.
+**The SatPass data server.** SatPass downloads orbit data, radio transmitter data and the AMSAT satellite status from `satpass-data.pages.dev`. The orbit data comes from CelesTrak, which uses data from USSPACECOM. The transmitter data comes from SatNOGS DB. The satellite status comes from AMSAT, and the status file contains no callsigns and no grid squares. The developer operates this server on Cloudflare Pages. The requests ask only for public data files and contain no data about you. Cloudflare uses the IP address of your device to send the files, as all web hosts do. The [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/) applies. The developer does not receive or keep request logs.
 
 **Apple Maps, when you add or edit a location.** SatPass sends the coordinates of that location to Apple to find its time zone. The [Apple privacy policy](https://www.apple.com/legal/privacy/) applies.
 
@@ -23,6 +24,8 @@ SatPass Planner predicts when satellites pass over you. It is for radio amateurs
 **iCloud.** iCloud syncs your saved locations with their skylines and light pollution classes, your favorite satellites, your alert rules and your contact log between your devices. This data is in your private iCloud database. The developer cannot read it.
 
 **hams.at, for rover activations (Pro).** When you open the Activations screen or the details of a pass, SatPass downloads the public list of activations from `hams.at`. The request contains no location, no callsign and no account data. hams.at sees the IP address of your device and the time. SatPass calculates on your device which activations you can work.
+
+**AMSAT, for a report that you send.** In the form Report to AMSAT, you can tell AMSAT if you heard a satellite. SatPass sends the report only when you select Send. The report goes directly from your device to `status.amsat.org`, not through the server of the developer. It contains the mode of the satellite, what you observed, the time, your callsign and your grid square. The grid square has 4 characters if you do not change it, and you can remove it. The request also contains the name and the version of SatPass. AMSAT sees the IP address of your device. **AMSAT publishes the report on its public website. You and the developer cannot delete it.**
 
 **Data sources that you add.** You can add an orbit data source from a web address. SatPass then downloads the data directly from that address.
 
@@ -36,6 +39,7 @@ SatPass Planner predicts when satellites pass over you. It is for radio amateurs
 - You can type a Maidenhead grid square or coordinates. SatPass then does not need location access.
 - An approximate location is sufficient. SatPass works when Precise Location is off.
 - SatPass uses your location on your device. It sends location data only to Apple, for the time zone search, the maps and the directions above.
+- A report to AMSAT contains the grid square that the form shows. You can change it or remove it before you select Send.
 
 ## Camera and motion sensors
 
@@ -69,7 +73,7 @@ The system on your device schedules the pass alerts and the pass alarms, and it 
 
 - **On your device:** the selected location, the display settings, the radio settings and the downloaded satellite data. SatPass also keeps a copy of your next passes for the widgets.
 - **On your device, for the Sked Planner:** the grid square and the name or callsign of the other station, as you typed them. SatPass sends them to no one.
-- **On your device, for the contact log:** your callsign, for your next contacts.
+- **On your device, for the contact log:** your callsign, for your next contacts and for your reports to AMSAT.
 - **On your device, for the SSTV decoder:** the decoded pictures, with their mode, time and satellite.
 - **On your device, for the memory channels:** the selected satellites, the number of channels, the step, the first memory and the tones.
 - **On your device, for the transits:** the search radius, and the selection of the Sun, the Moon or both.
@@ -94,6 +98,7 @@ The App Store supplies purchases and updates. You can choose to share analytics 
 - When you delete a location, a favorite, an alert rule or a contact, SatPass removes it from your device and from your iCloud database. SatPass also removes the skyline of that location.
 - When you remove a pass alarm or a Live Activity in SatPass, the system removes it from your device.
 - When you delete an SSTV picture, SatPass removes it from your device.
+- SatPass cannot delete a report that AMSAT accepted. If you send a new report for the same satellite in the same period of 15 minutes, only the new report counts. AMSAT keeps the first report.
 - When you delete the app, the system removes its data from the device.
 - To remove the SatPass data from iCloud on all devices, use these settings:
   - iPhone and iPad: Settings › your name › iCloud › Manage Account Storage.
@@ -101,7 +106,7 @@ The App Store supplies purchases and updates. You can choose to share analytics 
 
 ## Children
 
-SatPass collects no data from any person. This includes children under 13.
+SatPass collects no data for the developer from any person. This includes children under 13. A report to AMSAT needs the callsign of a radio amateur.
 
 ## Changes to this policy
 

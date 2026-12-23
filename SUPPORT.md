@@ -2,7 +2,7 @@
 
 SatPass Planner predicts satellite passes on iPhone, iPad and Mac. It also gives Doppler tuning and radio control for radio amateurs. On your device, its name is SatPass. This page tells you how to find help, report a problem or ask for a feature.
 
-Last updated: December 17, 2026
+Last updated: December 23, 2026
 
 ## Help
 
@@ -60,10 +60,16 @@ SatPass can control all radios and rotators that Hamlib supports. It connects to
 SatPass Pro costs US $2.99 each year, or US $9.99 one time. The App Store shows the price in your currency. Both options are for iPhone, iPad and Mac. Both options work with Family Sharing.
 
 **The sources of the data.**
-The orbit data comes from CelesTrak, which uses data from USSPACECOM. The radio transmitter data comes from SatNOGS DB (CC BY-SA 4.0). Refer to Settings › Acknowledgements.
+The orbit data comes from CelesTrak, which uses data from USSPACECOM. The radio transmitter data comes from SatNOGS DB (CC BY-SA 4.0). Satellite status data: AMSAT, https://status.amsat.org (CC BY 4.0). SatPass summarizes the reports. Refer to Settings › Acknowledgements.
+
+**The AMSAT status of a satellite.**
+Radio amateurs tell AMSAT which satellites they heard. SatPass shows a summary of the reports of the last 24 hours. The status is not a measurement by SatPass, and it can be different at your location. SatPass shows no status for a satellite that AMSAT does not know.
+
+**A report to AMSAT.**
+CAUTION: AMSAT publishes each report with your callsign, your grid square and the time. SatPass and the developer cannot delete it. Report only what you observed. To correct a report, send a new one in the same period of 15 minutes. AMSAT does not accept some callsigns that are correct, for example W1A. SatPass cannot change this.
 
 **Your data.**
-SatPass sends no personal data to the developer. Refer to the [privacy policy](PRIVACY.md).
+SatPass sends no personal data to the developer. A report to AMSAT goes directly to AMSAT, and only when you select Send. Refer to the [privacy policy](PRIVACY.md).
 
 ## Feature requests
 

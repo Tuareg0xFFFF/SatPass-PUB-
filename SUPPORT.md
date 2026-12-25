@@ -59,6 +59,18 @@ SatPass can control all radios and rotators that Hamlib supports. It connects to
 **The price of Pro.**
 SatPass Pro costs US $2.99 each year, or US $9.99 one time. The App Store shows the price in your currency. Both options are for iPhone, iPad and Mac. Both options work with Family Sharing.
 
+**The price of Station.**
+SatPass Station costs US $39.99 one time. It includes all of Pro and three more tools: the EME planner, the meteor scatter planner and the link margin. If you have Pro Lifetime, the upgrade costs US $29.99. The App Store shows the price in your currency. Station is for iPhone, iPad and Mac, and it works with Family Sharing. Each device needs version 1.3 or later.
+
+**An annual subscription and Station.**
+Station does not stop an annual subscription. If you have the two, cancel the subscription in Settings › SatPass Pro › Manage Subscription.
+
+**The accuracy of the link margin and of the EME signal.**
+The values are approximate. An error of 5 to 10 dB is typical, because the satellite power and the local noise are usually not known.
+
+**The antenna control on the Moon.**
+CAUTION: Before you start the control, make sure that the antenna can move freely. Stay near the antenna during the control. If SatPass does not run for more than one minute, the control stops. Then start it again.
+
 **The sources of the data.**
 The orbit data comes from CelesTrak, which uses data from USSPACECOM. The radio transmitter data comes from SatNOGS DB (CC BY-SA 4.0). Satellite status data: AMSAT, https://status.amsat.org (CC BY 4.0). SatPass summarizes the reports. Refer to Settings › Acknowledgements.
 

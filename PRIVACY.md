@@ -77,6 +77,7 @@ The system on your device schedules the pass alerts and the pass alarms, and it 
 - **On your device, for the SSTV decoder:** the decoded pictures, with their mode, time and satellite.
 - **On your device, for the memory channels:** the selected satellites, the number of channels, the step, the first memory and the tones.
 - **On your device, for the transits:** the search radius, and the selection of the Sun, the Moon or both.
+- **On your device, for the tools of Station:** the data of your antennas and receivers, your transmit power and the local radio noise. SatPass also keeps the satellite powers that you change, the selected bands and the grid square of the other station. SatPass sends this data to no one.
 - **In the search index of your device:** the names of the satellites in the catalog, so that Spotlight and Siri can find them. This index contains no data about you.
 - **On your device, in the system:** the pass alarms and the Live Activities that you set.
 - **On your device, for the request to rate SatPass:** at most 10 dates, one number and one app version. The dates are your first start, some days of use, the last request and the last radio error. The number counts your saved contacts and tracked passes. SatPass sends this data to no one.
@@ -84,7 +85,7 @@ The system on your device schedules the pass alerts and the pass alarms, and it 
 
 ## Purchases
 
-The App Store sells SatPass Pro. Apple processes the payments. The developer does not receive your payment details. SatPass checks your purchases with Apple, on your device.
+The App Store sells SatPass Pro and SatPass Station. Apple processes the payments. The developer does not receive your payment details. SatPass checks your purchases with Apple, on your device.
 
 ## Apple analytics
 

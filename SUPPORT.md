@@ -2,7 +2,7 @@
 
 SatPass Planner predicts satellite passes on iPhone, iPad and Mac. It also gives Doppler tuning and radio control for radio amateurs. On your device, its name is SatPass. This page tells you how to find help, report a problem or ask for a feature.
 
-Last updated: December 23, 2026
+Last updated: December 25, 2026
 
 ## Help
 

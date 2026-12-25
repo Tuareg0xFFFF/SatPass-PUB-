@@ -1,6 +1,6 @@
 # Privacy Policy for SatPass Planner
 
-Last updated: December 23, 2026
+Last updated: December 25, 2026
 
 SatPass Planner predicts when satellites pass over you. It is for radio amateurs and satellite observers, on iPhone, iPad and Mac. On your device, its name is SatPass. This policy applies to the app on all three platforms.
 

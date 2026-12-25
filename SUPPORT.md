@@ -62,6 +62,8 @@ SatPass Pro costs US $2.99 each year, or US $9.99 one time. The App Store shows 
 **The price of Station.**
 SatPass Station costs US $39.99 one time. It includes all of Pro and three more tools: the EME planner, the meteor scatter planner and the link margin. If you have Pro Lifetime, the upgrade costs US $29.99. The App Store shows the price in your currency. Station is for iPhone, iPad and Mac, and it works with Family Sharing. Each device needs version 1.3 or later.
 
+Version 1.3 is available for iPhone and iPad. The Mac version will follow. Until then, a Mac does not unlock the functions of Station or Pro from a Station purchase.
+
 **An annual subscription and Station.**
 Station does not stop an annual subscription. If you have the two, cancel the subscription in Settings › SatPass Pro › Manage Subscription.
 

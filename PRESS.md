@@ -34,6 +34,8 @@ SatPass Planner is an app for iPhone, iPad and Mac. It predicts when satellites 
 
 ## New in version 1.3: SatPass Station
 
+Version 1.3 is available for iPhone and iPad. The Mac version will follow. Until then, a Mac does not unlock the functions of Station or Pro from a Station purchase.
+
 SatPass Station is a new plan for weak signal work. It includes all of Pro and three tools:
 
 - EME planner: the times in the next 30 days when you and one other station see the Moon. It shows the Doppler shift, the path loss and the angle to the Sun. The antenna rotator can follow the Moon.
